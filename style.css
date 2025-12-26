@@ -1,0 +1,151 @@
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent:#d32f2f;
+      --muted:#6b7280;
+      --radius:12px;
+      --container:1100px;
+      --glass: rgba(0,0,0,0.04);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, "Segoe UI", Roboto, Arial, sans-serif;
+      background:linear-gradient(180deg,#f6f8fb 0%, #eef2f7 100%);
+      color:#0f1724;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:24px;
+    }
+    .container{max-width:var(--container);margin:0 auto;padding:0 16px}
+    header.header{background:var(--card);border-radius:14px;padding:14px 18px;margin-bottom:18px;box-shadow:0 6px 20px rgba(16,24,40,0.06)}
+    .navbar{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .nav-logo{font-weight:700;color:var(--accent);text-decoration:none;font-size:1.05rem}
+    .nav-menu{list-style:none;margin:0;padding:0;display:flex;gap:12px;align-items:center}
+    .nav-menu a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-weight:600}
+    .nav-menu a:hover{background:var(--glass);color:#111}
+
+    #hero{display:flex;gap:20px;align-items:center;background:linear-gradient(90deg,#fff,#fbfdff);padding:22px;border-radius:12px;box-shadow:0 8px 30px rgba(16,24,40,0.04)}
+    .hero-avatar{width:160px;height:160px;border-radius:12px;object-fit:cover;border:4px solid #fff;box-shadow:0 8px 30px rgba(16,24,40,0.06)}
+    .hero-content h1{margin:0;font-size:1.6rem;color:#0b1220}
+    .hero-content p{margin:8px 0;color:var(--muted)}
+    .cta-buttons{display:flex;gap:10px;margin-top:12px}
+    .cta-button{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .cta-button-primary{background:var(--accent);color:#fff}
+    .cta-button-secondary{background:#fff;border:1px solid var(--glass);color:var(--muted)}
+
+    .section{background:var(--card);border-radius:12px;padding:18px;margin-top:16px;box-shadow:0 6px 20px rgba(16,24,40,0.04)}
+    .section-title{margin:0 0 12px 0;font-size:1.15rem;color:#0b1220}
+    .about-content p{margin:8px 0;color:var(--muted)}
+
+    .achievements-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .achievement-card{background:linear-gradient(180deg,#fff,#fbfbff);border-radius:10px;padding:12px;display:flex;gap:12px;align-items:flex-start;border:1px solid var(--glass)}
+    .achievement-card img{width:72px;height:72px;border-radius:8px;object-fit:cover}
+    .achievement-card h3{margin:0;font-size:1rem}
+    .details-button{display:inline-block;margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:0.9rem}
+
+    .skills-grid{display:flex;flex-wrap:wrap;gap:8px}
+    .skill-badge{background:#fff;padding:8px 10px;border-radius:999px;border:1px solid var(--glass;color:var(--muted));font-weight:600;color:var(--muted)}
+
+    .technologies-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+    .tech-card{background:linear-gradient(180deg,#fff,#fbfbff);padding:12px;border-radius:10px;border:1px solid var(--glass)}
+    .tech-card h3{margin:8px 0 6px 0}
+    .tech-icon img{width:36px;height:36px}
+
+    .experience-item,.project-item{margin-bottom:12px}
+    .experience-header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .experience-date{color:var(--muted);font-weight:600}
+
+    .project-features{margin:8px 0 0 18px;color:var(--muted)}
+
+    .contact-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .contact-link-btn{padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:700;color:#fff}
+    .contact-link-btn.email{background:#0b84ff}
+    .contact-link-btn.telegram{background:#2a9df4}
+    .contact-link-btn.linkedin{background:#0077b5}
+    .contact-link-btn.github{background:#111}
+
+    footer.footer{text-align:center;color:var(--muted);margin-top:18px;font-size:0.95rem}
+
+    @media (max-width:880px){
+      #hero{flex-direction:column;align-items:center;text-align:center}
+      .hero-avatar{width:140px;height:140px}
+      .nav-menu{display:none}
+    }
+
+    /* Секция: Технологии, которыми я владею (Section 3) */
+.technologies-section {
+  background: linear-gradient(180deg, #f0f7ff 0%, #eaf4ff 100%); /* контрастный фон относительно секции достижений */
+  padding: 6vh 0;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.technologies-wrap {
+  width: min(1200px, 92vw); /* базовая ширина 1200px, адаптивно */
+  padding: 36px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.95);
+  box-shadow: 0 10px 30px rgba(16,24,40,0.04);
+}
+
+/* Заголовок */
+.technologies-header { margin-bottom: 18px; }
+.technologies-header .section-title { color: #0b1220; font-size: 1.6rem; margin: 0 0 6px 0; }
+.technologies-header .section-subtitle { margin: 0; color: #6b7280; font-size: 0.98rem; }
+
+/* Grid: используем CSS Grid для карточек */
+.tech-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(4, 1fr); /* 4 карточки по горизонтали на больших экранах */
+  align-items: start;
+}
+
+/* Карточка технологии */
+.tech-card {
+  display: grid;
+  grid-template-columns: 96px 1fr; /* иконка слева, текст справа */
+  gap: 12px;
+  align-items: center;
+  background: #fff;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid rgba(0,0,0,0.04);
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.tech-card:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(16,24,40,0.06); }
+
+.tech-media { display:flex; align-items:center; justify-content:center; }
+.tech-icon { width:96px; height:96px; object-fit:cover; border-radius:10px; }
+
+/* Текстовая часть */
+.tech-body { display:flex; flex-direction:column; gap:6px; }
+.tech-title { margin:0; font-size:1.02rem; color:#0b1220; font-weight:700; }
+.tech-desc { margin:0; color:#6b7280; font-size:0.95rem; line-height:1.35; }
+
+/* Футер секции */
+.technologies-footer { margin-top:18px; text-align:left; }
+.btn { display:inline-block; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:700; }
+.btn-primary { background:#0b84ff; color:#fff; }
+
+/* Адаптивность: 3 колонки */
+@media (max-width:1300px) {
+  .tech-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+/* 2 колонки */
+@media (max-width:980px) {
+  .tech-grid { grid-template-columns: repeat(2, 1fr); }
+  .technologies-wrap { padding: 28px; }
+}
+
+/* Мобильные: 1 колонка, карточки вертикально */
+@media (max-width:600px) {
+  .tech-grid { grid-template-columns: 1fr; gap:12px; }
+  .tech-card { grid-template-columns: 72px 1fr; padding:12px; }
+  .tech-icon { width:72px; height:72px; border-radius:8px; }
+  .technologies-wrap { padding:20px; }
+}
+
+    
